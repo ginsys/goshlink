@@ -1,0 +1,30 @@
+# goshlink configuration example
+# Copy this file to ~/.config/goshlink/config.toml and fill in your values
+# Or run: goshlink config
+
+# Base URL of your Shlink instance (scheme + host + optional subpath)
+# Do NOT include /rest/v3 - it will be appended automatically
+# Examples:
+#   https://s.example.com
+#   https://example.com/shlink
+base_url = "https://s.example.com"
+
+# Shlink API key
+# Get this from your Shlink instance settings
+# Recommended: Use environment variable GOSHLINK_API_KEY instead
+api_key = ""
+
+# Default domain for short URLs when --domain flag is not specified
+default_domain = "s.example.com"
+
+# Sorting for plain text output
+# Options: "domain,path" (default), "path,domain"
+list_sort = "domain,path"
+
+# Domain aliases for easy selection
+# Use aliases with --domain flag instead of typing full domain names
+# Example: goshlink create --domain prod mylink https://example.com
+[domains]
+prod = "s.example.com"
+work = "go.example.net"
+lab  = "s.home.arpa"
