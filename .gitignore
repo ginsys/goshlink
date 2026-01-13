@@ -23,6 +23,9 @@ vendor/
 # Release artifacts
 dist/
 
+# Generated third-party license bundle
+LICENSES/
+
 # IDE-specific files
 .vscode/
 .idea/

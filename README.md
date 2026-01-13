@@ -531,3 +531,10 @@ For more information about Shlink, visit [shlink.io](https://shlink.io/).
 ## Contributing
 
 Contributions welcome! Please open an issue or pull request.
+
+## License
+
+goshlink is licensed under the GNU General Public License version 3 (GPL-3.0-only).
+
+- See `LICENSE` for the full license text.
+- Third-party dependencies are licensed under their respective terms; see `THIRD_PARTY_NOTICES.md` and the `LICENSES/` directory (generated via `make licenses`).

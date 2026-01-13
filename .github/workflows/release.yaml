@@ -47,6 +47,12 @@ jobs:
         with:
           go-version: "1.25"
 
+      - name: Install go-licenses
+        run: go install github.com/google/go-licenses@latest
+
+      - name: Generate third-party licenses
+        run: make licenses
+
       - name: Run GoReleaser
         uses: goreleaser/goreleaser-action@v6
         with:

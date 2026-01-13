@@ -25,6 +25,8 @@ archives:
       - LICENSE*
       - README*
       - config.example.toml
+      - THIRD_PARTY_NOTICES.md
+      - LICENSES/**
 
 checksum:
   name_template: 'checksums.txt'
